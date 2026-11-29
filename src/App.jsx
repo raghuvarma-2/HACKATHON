@@ -20,7 +20,7 @@ import CourseDetails from "./pages/CourseDetails";
 import Enrollment from "./pages/Enrollment";
 import Payment from "./pages/Payment";
 import MyCourses from "./pages/MyCourses";
-import Profile from "./pages/Profile";
+import Profile from "./pages/profile";
 
 // Instructor pages
 import InstructorDashboard from "./pages/instructor/InstructorDashboard";
