@@ -8,8 +8,7 @@ import {
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
-
-import ProtectedRoute from "./ProtectedRoute";
+import ProtectedRoute from "./components/ProtectedRoute1";
 
 // Student pages
 import Home from "./pages/Home";
@@ -38,7 +37,7 @@ function App() {
 
   const location = useLocation();
 
-  // Hide Navbar and Footer on authentication pages
+  // Hide Navbar and Footer on Login and Register pages
   const hideLayout =
     location.pathname === "/login" ||
     location.pathname === "/register";
