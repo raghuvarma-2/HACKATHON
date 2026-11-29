@@ -1,0 +1,718 @@
+/* ===================================
+   ACADEMIAX PREMIUM LOGIN PORTAL
+   FOREST GREEN & LUXURY GOLD
+=================================== */
+
+.lux-login-page {
+  min-height: 90vh;
+  padding: 45px 5%;
+  background: #faf9f4;
+  font-family: "Inter", Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lux-login-page * {
+  box-sizing: border-box;
+}
+
+.lux-login-container {
+  width: 100%;
+  max-width: 1250px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 28px;
+  overflow: hidden;
+  background: white;
+  border: 1px solid #e4e8df;
+  box-shadow: 0 25px 70px #022c221a;
+}
+
+/* =========================
+   LEFT PREMIUM PANEL
+========================= */
+
+.lux-login-info {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  padding: 40px;
+  background:
+    radial-gradient(
+      circle at 70% 25%,
+      #14785b,
+      transparent 45%
+    ),
+    linear-gradient(
+      145deg,
+      #022c22,
+      #064e3b
+    );
+  color: white;
+}
+
+.lux-bg-circle {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid #e7c66c22;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.lux-circle-one {
+  width: 450px;
+  height: 450px;
+  top: -180px;
+  right: -180px;
+}
+
+.lux-circle-two {
+  width: 500px;
+  height: 500px;
+  bottom: -300px;
+  left: -220px;
+}
+
+/* BRAND */
+
+.lux-login-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: white;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.lux-login-brand:hover {
+  color: #e7c66c;
+}
+
+.lux-brand-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e7c66c20;
+  color: #e7c66c;
+  border: 1px solid #e7c66c55;
+  border-radius: 13px;
+}
+
+.lux-login-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  padding: 9px 15px;
+  border: 1px solid #e7c66c55;
+  background: #e7c66c12;
+  color: #e7c66c;
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-top: 28px;
+}
+
+/* =========================
+   EDUCATION ILLUSTRATION
+========================= */
+
+.lux-login-visual {
+  position: relative;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lux-orbit {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid #e7c66c33;
+}
+
+.lux-orbit-one {
+  width: 250px;
+  height: 250px;
+}
+
+.lux-orbit-two {
+  width: 300px;
+  height: 300px;
+}
+
+.lux-education-stack {
+  width: 230px;
+  position: relative;
+  z-index: 2;
+  animation: luxFloat 5s ease-in-out infinite;
+}
+
+.lux-graduation-cap {
+  text-align: center;
+  color: #e7c66c;
+  transform: rotate(-10deg);
+  filter: drop-shadow(
+    8px 12px 6px #00000055
+  );
+  margin-bottom: -15px;
+}
+
+.lux-book {
+  height: 46px;
+  display: flex;
+  align-items: center;
+  padding-left: 18px;
+  border-radius: 6px 14px 14px 6px;
+  border-bottom: 7px solid #00000025;
+  box-shadow: 8px 10px 20px #00000033;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin: 5px 0;
+}
+
+.lux-book-gold {
+  width: 88%;
+  margin-left: 15px;
+  color: #604a13;
+  background: linear-gradient(
+    135deg,
+    #f7dfa0,
+    #d4af37
+  );
+  transform: rotate(-7deg);
+}
+
+.lux-book-green {
+  width: 100%;
+  background: linear-gradient(
+    135deg,
+    #34d399,
+    #047857
+  );
+  color: white;
+  transform: rotate(5deg);
+}
+
+.lux-book-ivory {
+  width: 95%;
+  background: linear-gradient(
+    135deg,
+    #fff9e8,
+    #d9c89c
+  );
+  color: #064e3b;
+  transform: rotate(-3deg);
+}
+
+/* FLOATING ICONS */
+
+.lux-floating {
+  position: absolute;
+  z-index: 3;
+  width: 53px;
+  height: 53px;
+  border-radius: 15px;
+  background: #ffffff12;
+  border: 1px solid #e7c66c44;
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e7c66c;
+  box-shadow: 0 10px 20px #00000022;
+  animation: luxFloat 4s ease-in-out infinite;
+}
+
+.lux-float-one {
+  top: 20%;
+  left: 3%;
+}
+
+.lux-float-two {
+  top: 12%;
+  right: 5%;
+  animation-delay: 1s;
+}
+
+.lux-float-three {
+  bottom: 13%;
+  right: 4%;
+  animation-delay: 2s;
+}
+
+@keyframes luxFloat {
+
+  0%, 100% {
+    translate: 0 0;
+  }
+
+  50% {
+    translate: 0 -10px;
+  }
+
+}
+
+/* =========================
+   LEFT PANEL CONTENT
+========================= */
+
+.lux-login-content h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 3.5vw, 48px);
+  line-height: 1.2;
+  font-weight: 600;
+  color: white;
+  margin: 10px 0 15px;
+}
+
+.lux-login-content h1 span {
+  color: #e7c66c;
+}
+
+.lux-login-content h3 {
+  color: #e7c66c;
+  font-size: 19px;
+  font-weight: 500;
+  margin: 12px 0;
+}
+
+.lux-login-content p {
+  color: #d1e8dc;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.lux-login-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.lux-login-benefits div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #e0eee6;
+}
+
+.lux-login-benefits svg {
+  color: #e7c66c;
+  flex-shrink: 0;
+}
+
+.lux-panel-footer {
+  border-top: 1px solid #ffffff22;
+  padding-top: 22px;
+  margin-top: 30px;
+  color: #e7c66c;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+/* =========================
+   RIGHT LOGIN PANEL
+========================= */
+
+.lux-login-form-panel {
+  background: #faf9f4;
+  padding: 50px 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lux-login-card {
+  width: 100%;
+  max-width: 420px;
+}
+
+.lux-login-lock {
+  width: 65px;
+  height: 65px;
+  border-radius: 18px;
+  background: #e5f5eb;
+  border: 1px solid #c6e5d2;
+  color: #064e3b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 20px #064e3b10;
+}
+
+.lux-form-label {
+  color: #a17b24;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.lux-login-card h1 {
+  font-family: Georgia, serif;
+  font-size: 48px;
+  color: #064e3b;
+  font-weight: 600;
+  margin: 12px 0;
+}
+
+.lux-form-description {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 32px;
+}
+
+/* =========================
+   INPUT FIELDS
+========================= */
+
+.lux-login-card form label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #263e33;
+  margin-bottom: 10px;
+}
+
+.lux-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  border: 1px solid #d7e3da;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 23px;
+  transition: 0.25s ease;
+}
+
+.lux-input-wrapper:focus-within {
+  border-color: #059669;
+  box-shadow: 0 0 0 4px #05966912;
+}
+
+.lux-input-wrapper > svg {
+  color: #047857;
+  flex-shrink: 0;
+}
+
+.lux-input-wrapper input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #14251f;
+  font-size: 14px;
+  padding: 0;
+}
+
+.lux-input-wrapper input::placeholder {
+  color: #94a3b8;
+}
+
+.lux-password-toggle {
+  background: transparent;
+  border: none;
+  padding: 0;
+  display: flex;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.lux-password-toggle:hover {
+  color: #064e3b;
+}
+
+/* =========================
+   PREMIUM SIGN IN BUTTON
+========================= */
+
+.lux-login-submit {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 1px solid #d4af3766;
+  border-radius: 12px;
+  padding: 17px;
+  background: linear-gradient(
+    135deg,
+    #022c22,
+    #047857
+  );
+  color: white;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 22px #064e3b25;
+  transition: 0.3s ease;
+  margin-top: 10px;
+}
+
+.lux-login-submit:hover:not(:disabled) {
+  background: linear-gradient(
+    135deg,
+    #064e3b,
+    #059669
+  );
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px #064e3b35;
+}
+
+.lux-login-submit:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.lux-spinner {
+  animation: luxSpin 1s linear infinite;
+}
+
+@keyframes luxSpin {
+
+  to {
+    transform: rotate(360deg);
+  }
+
+}
+
+/* =========================
+   ERROR MESSAGE
+========================= */
+
+.lux-login-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  padding: 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 22px;
+}
+
+.lux-login-error svg {
+  flex-shrink: 0;
+}
+
+/* =========================
+   DIVIDER
+========================= */
+
+.lux-login-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 30px 0 20px;
+}
+
+.lux-login-divider::before,
+.lux-login-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #dce5dc;
+}
+
+.lux-login-divider span {
+  font-size: 10px;
+  color: #849389;
+  letter-spacing: 1px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* CREATE ACCOUNT */
+
+.lux-create-account {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px;
+  border: 1px solid #064e3b;
+  border-radius: 12px;
+  color: #064e3b;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+  background: transparent;
+  transition: 0.3s ease;
+}
+
+.lux-create-account:hover {
+  background: #e5f5eb;
+  color: #064e3b;
+  transform: translateY(-2px);
+}
+
+/* SECURITY */
+
+.lux-security-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #64748b;
+  font-size: 12px;
+  margin-top: 27px;
+}
+
+.lux-security-message svg {
+  color: #059669;
+}
+
+.lux-back-home {
+  display: block;
+  text-align: center;
+  margin-top: 23px;
+  color: #047857;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.lux-back-home:hover {
+  text-decoration: underline;
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.lux-login-page button:focus-visible,
+.lux-login-page a:focus-visible {
+  outline: 3px solid #d4af37;
+  outline-offset: 4px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 1000px) {
+
+  .lux-login-page {
+    padding: 30px 3%;
+  }
+
+  .lux-login-info {
+    padding: 30px;
+  }
+
+  .lux-login-form-panel {
+    padding: 40px 30px;
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .lux-login-container {
+    grid-template-columns: 1fr;
+  }
+
+  .lux-login-info {
+    padding: 30px;
+  }
+
+  .lux-login-visual {
+    min-height: 300px;
+  }
+
+  .lux-login-content {
+    text-align: center;
+  }
+
+  .lux-login-benefits {
+    align-items: center;
+  }
+
+  .lux-panel-footer {
+    text-align: center;
+  }
+
+  .lux-login-form-panel {
+    padding: 40px 25px;
+  }
+
+  .lux-login-card {
+    max-width: 100%;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .lux-login-page {
+    padding: 15px;
+  }
+
+  .lux-login-container {
+    border-radius: 18px;
+  }
+
+  .lux-login-info {
+    padding: 25px 20px;
+  }
+
+  .lux-login-brand {
+    font-size: 22px;
+  }
+
+  .lux-login-content h1 {
+    font-size: 32px;
+  }
+
+  .lux-login-card h1 {
+    font-size: 38px;
+  }
+
+  .lux-orbit-one {
+    width: 220px;
+    height: 220px;
+  }
+
+  .lux-orbit-two {
+    width: 260px;
+    height: 260px;
+  }
+
+  .lux-floating {
+    width: 42px;
+    height: 42px;
+  }
+
+  .lux-login-form-panel {
+    padding: 35px 20px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .lux-education-stack,
+  .lux-floating {
+    animation: none;
+  }
+
+  .lux-login-submit,
+  .lux-create-account {
+    transition: none;
+  }
+
+}
